@@ -1,0 +1,45 @@
+{
+  "random_seed": 42,
+  "rows": 4806,
+  "unique_movies": 4800,
+  "labelled_queries": 4772,
+  "genres": 20,
+  "results": {
+    "random": {
+      "genre_precision_at_5": 0.5032271584241408,
+      "genre_ndcg_at_5": 0.5026680841100315,
+      "genre_hit_rate_at_5": 0.9195305951383068,
+      "catalogue_coverage": 0.994375,
+      "reached_ids": 4773,
+      "pairwise_genre_distance": 0.8295473134611351,
+      "short_lists": 0
+    },
+    "popular": {
+      "genre_precision_at_5": 0.5182313495389774,
+      "genre_ndcg_at_5": 0.5277481107178654,
+      "genre_hit_rate_at_5": 0.952430846605197,
+      "catalogue_coverage": 0.00125,
+      "reached_ids": 6,
+      "pairwise_genre_distance": 0.6373072087175189,
+      "short_lists": 0
+    },
+    "genre_masked": {
+      "genre_precision_at_5": 0.6960603520536462,
+      "genre_ndcg_at_5": 0.7038101199281633,
+      "genre_hit_rate_at_5": 0.962699077954736,
+      "catalogue_coverage": 0.8785416666666667,
+      "reached_ids": 4217,
+      "pairwise_genre_distance": 0.7210623496195736,
+      "short_lists": 11
+    },
+    "release": {
+      "genre_precision_at_5": 0.8966890192791283,
+      "genre_ndcg_at_5": 0.8996121921850074,
+      "genre_hit_rate_at_5": 0.990360435875943,
+      "catalogue_coverage": 0.8364583333333333,
+      "reached_ids": 4015,
+      "pairwise_genre_distance": 0.5829634078101111,
+      "short_lists": 11
+    }
+  }
+}
