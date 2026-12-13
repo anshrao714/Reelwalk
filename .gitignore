@@ -1,0 +1,20 @@
+# Raw data stays local. Only the exported catalogue belongs in the site.
+*.csv
+*.joblib
+*.pkl
+*.npy
+*.npz
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
