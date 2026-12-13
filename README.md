@@ -4,7 +4,7 @@
 
 Explore a pixel-art cinema square, walk into a genre theatre and choose a film. Reelwalk finds similar movies using their plots, keywords, cast, directors and genres. Each pick leads to another set of recommendations, so you can follow a trail from one movie to the next.
 
-[Notebook](ml/reelwalk.ipynb) · [Architecture](docs/architecture.md) · [Evaluation](docs/evaluation.md) · [Run locally](#run-locally)
+[**Launch Reelwalk**](https://reelwalk.vercel.app) · [Notebook](ml/reelwalk.ipynb) · [Architecture](docs/architecture.md) · [Evaluation](docs/evaluation.md) · [Run locally](#run-locally)
 
 ![Reelwalk's central square with five theatres and a controllable character](docs/screenshots/square.jpg)
 
